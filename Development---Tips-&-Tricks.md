@@ -1,3 +1,7 @@
+## Useful resources:
+- https://lazka.github.io/pgi-docs/
+
+
 ## CMake Errors/Flutter fails running with linux
 
 ```
